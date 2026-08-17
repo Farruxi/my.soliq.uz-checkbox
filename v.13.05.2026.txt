@@ -3,7 +3,7 @@
 // @namespace    soliq-faktura-tools
 // @version      2.5
 // @description  Checkboxes + column highlighting + fixed calculator + header select all
-// @match        https://my.soliq.uz/faktura/*
+// @match        https://oldmy.soliq.uz/faktura/*
 // @grant        none
 // ==/UserScript==
 
